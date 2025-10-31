@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Button Close Laravel</name>
+   <tag></tag>
+   <elementGuidId>02190ad2-b368-4f6c-8eda-39a5164bf335</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[2]/a</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a.phpdebugbar-close-btn</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>.phpdebugbar-close-btn</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>14ebb2e6-eaba-45cc-98f7-e0e62f32e1b3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>phpdebugbar-close-btn</value>
+      <webElementGuid>9248d18e-55a8-42a3-8fcc-9e37fd24fd0c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;form-login-body&quot;]/div[@class=&quot;phpdebugbar phpdebugbar-minimized&quot;]/div[@class=&quot;phpdebugbar-header&quot;]/div[@class=&quot;phpdebugbar-header-right&quot;]/a[@class=&quot;phpdebugbar-close-btn&quot;]</value>
+      <webElementGuid>c9a2d12a-2eb0-4250-b21f-7e6f8b702267</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/a</value>
+      <webElementGuid>f81d5296-0bb1-4999-8617-6c6b35a005cf</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

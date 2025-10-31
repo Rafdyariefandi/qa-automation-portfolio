@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>ScrollSidebarHomepage</name>
+   <tag></tag>
+   <elementGuidId>0ed1b3a9-a307-40b2-83c9-8ba51b25fcb1</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='ascrail2000']/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#ascrail2000 > div.nicescroll-cursors</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#ascrail2000 div</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>0b18a07a-aec8-4154-99d3-0c97f3c49702</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>nicescroll-cursors</value>
+      <webElementGuid>d691973c-5352-4786-ba06-b9afd70b0a7f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;ascrail2000&quot;)/div[@class=&quot;nicescroll-cursors&quot;]</value>
+      <webElementGuid>0e92a037-a60b-430c-8277-d36c83b1b4bf</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='ascrail2000']/div</value>
+      <webElementGuid>9f096aa7-5e74-4133-b398-acdc70546eaa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[6]/div</value>
+      <webElementGuid>ff4e1ae0-1ef3-4423-bdb6-393f69b47edd</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

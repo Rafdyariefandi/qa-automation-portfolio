@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>loginAccount</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fd6ade7c-3292-468f-ae88-6c5c9e95da68</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>228740d6-bf94-4fd3-b597-73ba5d08df58</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b8c8f9db-2d0d-4699-922a-f3fb9a18e523</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'rexy'</defaultValue>
+      <description></description>
+      <id>228740d6-bf94-4fd3-b597-73ba5d08df58</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>'Agan12345'</defaultValue>
+      <description></description>
+      <id>b8c8f9db-2d0d-4699-922a-f3fb9a18e523</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+</TestCaseEntity>

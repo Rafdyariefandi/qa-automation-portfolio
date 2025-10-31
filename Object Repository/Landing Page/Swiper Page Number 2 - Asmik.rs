@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Swiper Page Number 2 - Asmik</name>
+   <tag></tag>
+   <elementGuidId>8723fd8a-656e-4fc4-996f-f6c5650f1e08</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//section[@id='hero']/div/div/div[2]/div/div[2]/span[2]</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>id(&quot;hero&quot;)/div[@class=&quot;container&quot;]/div[@class=&quot;row&quot;]/div[@class=&quot;col-lg-6&quot;]/div[@class=&quot;swiper swiper-coverflow swiper-3d swiper-initialized swiper-horizontal swiper-watch-progress&quot;]/div[@class=&quot;swiper-pagination swiper-pagination-clickable swiper-pagination-bullets swiper-pagination-horizontal&quot;]/span[@class=&quot;swiper-pagination-bullet swiper-pagination-bullet-active&quot;]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>span.swiper-pagination-bullet.swiper-pagination-bullet-active</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Go to slide 2&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>10609c7f-f04c-4fae-836d-f54c0e2b093b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>swiper-pagination-bullet swiper-pagination-bullet-active</value>
+      <webElementGuid>32155263-b61b-4bc3-bf42-d78e70e7d482</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>1e2dec77-0d1f-4afe-b085-ba09a23c83a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>803d1dce-d076-480a-b81f-df08b139a919</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>Go to slide 2</value>
+      <webElementGuid>113e255e-a5d7-4d61-8ed2-4fcab5411d38</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-current</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>3aae1fb8-cd07-47fc-bfff-493fe00acbe0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;hero&quot;)/div[@class=&quot;container&quot;]/div[@class=&quot;row&quot;]/div[@class=&quot;col-lg-6&quot;]/div[@class=&quot;swiper swiper-coverflow swiper-3d swiper-initialized swiper-horizontal swiper-watch-progress&quot;]/div[@class=&quot;swiper-pagination swiper-pagination-clickable swiper-pagination-bullets swiper-pagination-horizontal&quot;]/span[@class=&quot;swiper-pagination-bullet swiper-pagination-bullet-active&quot;]</value>
+      <webElementGuid>c2acdfa5-4aa1-4049-a96f-f2786f4446de</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//section[@id='hero']/div/div/div[2]/div/div[2]/span[2]</value>
+      <webElementGuid>1279673d-85f4-4c56-9f54-81720c298d5e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//span[2]</value>
+      <webElementGuid>e68c1d66-5360-4724-90b6-07b5dfb8b5df</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>BASC-17-01-007 Filter tipe report Covering summary product Asuransi Mikro</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>730b0b02-f1d1-4c32-b2a6-45de03b0856d</testCaseGuid>
+</TestCaseEntity>

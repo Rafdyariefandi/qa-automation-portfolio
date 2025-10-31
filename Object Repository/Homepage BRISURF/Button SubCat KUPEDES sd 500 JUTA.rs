@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Button SubCat KUPEDES sd 500 JUTA</name>
+   <tag></tag>
+   <elementGuidId>bda192c0-7330-4d13-b9c7-7f8e91105efa</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//aside[@id='sidebar-wrapper']/ul/li[6]/ul/li[3]/ul/li[2]/a</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;KUPEDES s/d 500 JUTA&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>25e602d8-d517-486e-a98d-164b5ec8125a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>nav-link</value>
+      <webElementGuid>45b141f8-b315-4b2f-8141-74a426af9828</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://dev-app-brisurf.brins.co.id/claimconfirmation/kupedes/kupedes-500jt</value>
+      <webElementGuid>cd3ae313-88f3-4a26-a33b-c7df5c3e3bfb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>KUPEDES s/d 500 JUTA</value>
+      <webElementGuid>46e9c57e-23df-4abb-9d3c-72b96764c92d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;sidebar-wrapper&quot;)/ul[@class=&quot;sidebar-menu&quot;]/li[@class=&quot;dropdown&quot;]/ul[@class=&quot;dropdown-menu&quot;]/li[@class=&quot;dropdown&quot;]/ul[@class=&quot;dropdown-menu&quot;]/li[2]/a[@class=&quot;nav-link&quot;]</value>
+      <webElementGuid>16a26b18-caea-41fd-9625-622d7c1c9542</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//aside[@id='sidebar-wrapper']/ul/li[6]/ul/li[3]/ul/li[2]/a</value>
+      <webElementGuid>349b0732-ef9b-4b1b-b2ab-c04ad89244ac</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>//a[contains(text(),'KUPEDES s/d 500 JUTA')]</value>
+      <webElementGuid>8ae476bd-0e3d-411c-8ff7-94b2543f0d6c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='KUPEDES UTAMA'])[1]/following::a[1]</value>
+      <webElementGuid>ecd9d2a2-2cdd-481d-80ab-fda90e8767ca</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='KUPEDES'])[7]/following::a[2]</value>
+      <webElementGuid>5fa8a638-d7a1-4017-aa90-aecd49a7e9aa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='KECEKU'])[1]/preceding::a[1]</value>
+      <webElementGuid>008b2f49-9a49-4d62-81e6-8354ce35e332</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='KECE'])[1]/preceding::a[2]</value>
+      <webElementGuid>1fe7d47a-f1c3-46f7-9b01-c255e9fd2473</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='KUPEDES s/d 500 JUTA']/parent::*</value>
+      <webElementGuid>8ce64156-2a42-4a06-bff0-3076ec68bbd0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, 'https://dev-app-brisurf.brins.co.id/claimconfirmation/kupedes/kupedes-500jt')]</value>
+      <webElementGuid>c6411e8e-1493-4fd3-92af-783ca4bb61f9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//li[6]/ul/li[3]/ul/li[2]/a</value>
+      <webElementGuid>c8631daf-c9f5-4bec-8a88-1ae8df619cc0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://dev-app-brisurf.brins.co.id/claimconfirmation/kupedes/kupedes-500jt' and (text() = 'KUPEDES s/d 500 JUTA' or . = 'KUPEDES s/d 500 JUTA')]</value>
+      <webElementGuid>9c095588-b74e-47f0-936e-36fcc0d639ce</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

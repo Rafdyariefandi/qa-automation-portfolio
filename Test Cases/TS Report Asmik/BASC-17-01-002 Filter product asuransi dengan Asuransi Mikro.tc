@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Filter product asuransi dengan Asuransi Mikro</description>
+   <name>BASC-17-01-002 Filter product asuransi dengan Asuransi Mikro</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3e6e19fa-f627-4a07-af52-a2a5a678266c</testCaseGuid>
+</TestCaseEntity>

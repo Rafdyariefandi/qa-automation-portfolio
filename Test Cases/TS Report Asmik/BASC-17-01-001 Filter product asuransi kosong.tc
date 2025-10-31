@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Tidak input filter product asuransi. Tapi mengisi Tanggal awal dan akhir</description>
+   <name>BASC-17-01-001 Filter product asuransi kosong</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6bc17773-3f6c-49e7-a1ee-e7889b72bad5</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>CovToClaim - FID10483</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>931d4f4c-26c1-4a3d-b3e6-9212c2b61975</testCaseGuid>
+</TestCaseEntity>

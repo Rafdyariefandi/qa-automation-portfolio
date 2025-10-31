@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Dropdown Persetujuan Doc ConPus</name>
+   <tag></tag>
+   <elementGuidId>0141daf5-0778-40f5-b085-b2ce2ba7c8f2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@name='PersetujuanClaim']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>select[name=&quot;PersetujuanClaim&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>select[name=&quot;PersetujuanClaim&quot;]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>15b7deff-f026-491e-9193-fc45a1e1a3b8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control</value>
+      <webElementGuid>16101d89-8b77-40bd-ba49-7988beef625c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>PersetujuanClaim</value>
+      <webElementGuid>b833b1c7-5141-4f5a-9a16-a88ed762c966</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                            Pilih Persetujuan Klaim
+                            Approve
+                            Reject
+                            Revisi
+                        </value>
+      <webElementGuid>77ad9ad2-9ab2-4a07-ade4-db3591d328a4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;frmApproval_maker&quot;)/div[@class=&quot;form-group&quot;]/select[@class=&quot;form-control&quot;]</value>
+      <webElementGuid>fdc45773-3a5d-41a1-b936-387e6715b20d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@name='PersetujuanClaim']</value>
+      <webElementGuid>a4992997-677a-4cde-b52c-a8c07c087171</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='frmApproval_maker']/div[3]/select</value>
+      <webElementGuid>7f0855aa-ef18-4b73-9ad4-24fce41392ba</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Persetujuan Klaim'])[1]/following::select[1]</value>
+      <webElementGuid>03b3cf6d-e251-4aa1-b57d-f81a8ec3179b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='test SLIK OJK'])[2]/following::select[1]</value>
+      <webElementGuid>0101b478-ae73-4db2-b173-9f2d86c0e5f4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Nominal Klaim'])[3]/preceding::select[1]</value>
+      <webElementGuid>4d9d1182-271e-43c5-9204-88e4652e888f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Keterangan'])[1]/preceding::select[1]</value>
+      <webElementGuid>d27e9403-d44e-4de7-9feb-2e576380558c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/select</value>
+      <webElementGuid>06ff8170-fa8f-4fd6-b02b-e415fe1491ba</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@name = 'PersetujuanClaim' and (text() = '
+                            Pilih Persetujuan Klaim
+                            Approve
+                            Reject
+                            Revisi
+                        ' or . = '
+                            Pilih Persetujuan Klaim
+                            Approve
+                            Reject
+                            Revisi
+                        ')]</value>
+      <webElementGuid>d9b575ba-56ec-40e3-b7a3-a45922d1733c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

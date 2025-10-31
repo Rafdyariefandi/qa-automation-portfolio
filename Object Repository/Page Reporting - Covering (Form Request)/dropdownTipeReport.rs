@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>dropdownTipeReport</name>
+   <tag></tag>
+   <elementGuidId>c98dd0c4-ea13-40be-a6aa-1fba786fe81e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='ReportType']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#ReportType</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#ReportType</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>a7215c22-fc79-4530-a0dc-e71a3c3facea</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control form-control-sm</value>
+      <webElementGuid>363f0245-bbc1-4eb9-a69e-ec03a9041c30</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>ReportType</value>
+      <webElementGuid>68e26792-63ab-4278-b4c7-b47de3ac8f7c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>ReportType</value>
+      <webElementGuid>89fcfc43-530a-43c3-bb31-70d7559f7b28</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                                                                             Pilih Tipe Report
+                                                                        </value>
+      <webElementGuid>1381570b-b62f-4e2f-acfd-f79541003ca6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;ReportType&quot;)</value>
+      <webElementGuid>a2ee3d64-127e-41f0-95f8-e2f349feba90</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='ReportType']</value>
+      <webElementGuid>462709b3-d220-465a-a98b-6f7040205464</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='home']/div/div/div/div/div/div/div[3]/form/div[5]/div/select</value>
+      <webElementGuid>8704e597-b3e1-47f8-b45e-5dcc9e52a2e6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tipe Report'])[1]/following::select[1]</value>
+      <webElementGuid>3349d0be-265a-4f71-851e-1d07b48e70db</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Cabang Brins'])[1]/following::select[2]</value>
+      <webElementGuid>405b50c6-6766-4c32-9acc-dd058d347128</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Filter Awal Bulan &amp; Tahun'])[1]/preceding::select[1]</value>
+      <webElementGuid>e2537c6e-198f-41cb-9c97-95a5b5e4291a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Filter Akhir Bulan &amp; Tahun'])[1]/preceding::select[3]</value>
+      <webElementGuid>6cce51d1-a316-4b47-b87a-14cbc034a658</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[5]/div/select</value>
+      <webElementGuid>a33aea6d-230a-450f-8de9-73fbdf9d78dd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@name = 'ReportType' and @id = 'ReportType' and (text() = '
+                                                                             Pilih Tipe Report
+                                                                        ' or . = '
+                                                                             Pilih Tipe Report
+                                                                        ')]</value>
+      <webElementGuid>8563b5dd-3c90-48f3-8400-2beddc5cb8a1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

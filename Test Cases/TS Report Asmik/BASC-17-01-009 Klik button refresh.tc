@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>BASC-17-01-009 Klik button refresh</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3079b444-e15c-4a6f-9313-93ae263c58cb</testCaseGuid>
+</TestCaseEntity>

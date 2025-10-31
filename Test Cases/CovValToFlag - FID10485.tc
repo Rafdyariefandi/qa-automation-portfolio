@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>CovValToFlag - FID10485</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a183bcaa-cd84-4735-9a98-4f9dd3b7736d</testCaseGuid>
+</TestCaseEntity>

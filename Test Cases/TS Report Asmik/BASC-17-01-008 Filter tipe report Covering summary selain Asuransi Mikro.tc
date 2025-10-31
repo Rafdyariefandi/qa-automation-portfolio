@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>BASC-17-01-008 Filter tipe report Covering summary selain Asuransi Mikro</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>50a0fa18-f3fc-4d6f-9a3e-91405fcc86ef</testCaseGuid>
+</TestCaseEntity>

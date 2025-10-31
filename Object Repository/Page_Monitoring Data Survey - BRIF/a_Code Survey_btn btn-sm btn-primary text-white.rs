@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Code Survey_btn btn-sm btn-primary text-white</name>
+   <tag></tag>
+   <elementGuidId>67dceeec-8c90-4665-ace2-eae406e0d801</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='main-content']/div/section/div[2]/div[2]/div/table/tbody/tr/td/a</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a.btn.btn-sm.btn-primary.text-white</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>1b6da995-68cc-4bd0-b885-f6ffc047cf04</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://dev-app-bpark.brins.co.id/brif/survey-showroom/feedback/eyJpdiI6IjNhYjYzc2Z5cFRITHlQTUhsTzBJR3c9PSIsInZhbHVlIjoiRjdyNDM5dWZIdURYa1NPUlZocGdYbnZXejlscXNmTFZJbGV6R2IrandwMHdQMDNoMllrc3k0T3FKQTg1RVdzcCIsIm1hYyI6IjE5MDAzZjc1NzYyM2E0ODg4M2ExZmE4NDJjZTIzMjM5MGQwMTgyNGJkZDg2ODY5OTBkMmU5N2I2Zjk2ZjM4YzEiLCJ0YWciOiIifQ==</value>
+      <webElementGuid>a32e1b14-8233-4b25-aa1c-3479ae1f6161</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-sm btn-primary text-white</value>
+      <webElementGuid>bda71976-4ae6-4148-8510-c3fe5983e7bf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;main-content&quot;)/div[@class=&quot;page-heading&quot;]/section[@class=&quot;section&quot;]/div[@class=&quot;card&quot;]/div[@class=&quot;card-body&quot;]/div[@class=&quot;table-responsive&quot;]/table[@class=&quot;table table-hover mb-0&quot;]/tbody[1]/tr[1]/td[@class=&quot;text-nowrap&quot;]/a[@class=&quot;btn btn-sm btn-primary text-white&quot;]</value>
+      <webElementGuid>abb2a26a-752b-4ee0-aa3b-6b4c23fc3d56</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='main-content']/div/section/div[2]/div[2]/div/table/tbody/tr/td/a</value>
+      <webElementGuid>e3884df9-2fd2-43fc-91ae-2fe28f5d9920</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Code Survey'])[2]/following::a[1]</value>
+      <webElementGuid>200a0ad2-9661-474e-af7f-7fe6bad021f9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='No Polisi'])[2]/following::a[1]</value>
+      <webElementGuid>b0216dce-d3c8-4cf3-aa68-c1bd9bbcc8ea</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Baru'])[2]/preceding::a[2]</value>
+      <webElementGuid>31defe14-1832-4fdb-9a95-42f4d0ae9369</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='-'])[1]/preceding::a[2]</value>
+      <webElementGuid>ecdc8b1f-318e-4f94-bdb6-89861fcc1232</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, 'https://dev-app-bpark.brins.co.id/brif/survey-showroom/feedback/eyJpdiI6IjNhYjYzc2Z5cFRITHlQTUhsTzBJR3c9PSIsInZhbHVlIjoiRjdyNDM5dWZIdURYa1NPUlZocGdYbnZXejlscXNmTFZJbGV6R2IrandwMHdQMDNoMllrc3k0T3FKQTg1RVdzcCIsIm1hYyI6IjE5MDAzZjc1NzYyM2E0ODg4M2ExZmE4NDJjZTIzMjM5MGQwMTgyNGJkZDg2ODY5OTBkMmU5N2I2Zjk2ZjM4YzEiLCJ0YWciOiIifQ==')]</value>
+      <webElementGuid>12721ea5-0c01-4bfa-a764-9da62e90fec9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td/a</value>
+      <webElementGuid>79ac4854-62e0-4cc4-9a3b-7e78b3ddc228</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://dev-app-bpark.brins.co.id/brif/survey-showroom/feedback/eyJpdiI6IjNhYjYzc2Z5cFRITHlQTUhsTzBJR3c9PSIsInZhbHVlIjoiRjdyNDM5dWZIdURYa1NPUlZocGdYbnZXejlscXNmTFZJbGV6R2IrandwMHdQMDNoMllrc3k0T3FKQTg1RVdzcCIsIm1hYyI6IjE5MDAzZjc1NzYyM2E0ODg4M2ExZmE4NDJjZTIzMjM5MGQwMTgyNGJkZDg2ODY5OTBkMmU5N2I2Zjk2ZjM4YzEiLCJ0YWciOiIifQ==']</value>
+      <webElementGuid>31e3a280-ad41-438f-86b6-2250a059ab96</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

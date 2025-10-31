@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>BASC-17-01-004 Request export excel semua cabang periode 1 tahun</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>90e0fc4f-dd3d-4c4c-9a23-3c981c6381d5</testCaseGuid>
+</TestCaseEntity>

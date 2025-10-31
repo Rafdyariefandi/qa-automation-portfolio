@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Neg All-KECE-Reject All MCS DUP 3</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>10bd2b1d-ab90-481b-8876-8533150f3c7a</testCaseGuid>
+</TestCaseEntity>

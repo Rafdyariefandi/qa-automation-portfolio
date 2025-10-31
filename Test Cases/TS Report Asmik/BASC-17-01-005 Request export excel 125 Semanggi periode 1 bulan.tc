@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>BASC-17-01-005 Request export excel 125 Semanggi periode 1 bulan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ce3d087e-27c6-48d1-a771-2ad63883216d</testCaseGuid>
+</TestCaseEntity>

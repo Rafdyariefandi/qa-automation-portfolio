@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>buttonDownloadExcel</name>
+   <tag></tag>
+   <elementGuidId>a3d2612e-f32d-450a-93ca-00ce400979c8</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//table[@id='table']/tbody/tr[3]/td[9]/a</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a.btn.btn-sm.btn-primary</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;22/04/2025 13:43:47 Rexy Maynaki Semua Cabang Asuransi Mikro 2023-01 2023-12 Selesai Diproses Covering Summary &quot;i] >> internal:role=link</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>f5d69963-bcc7-488e-b87e-84ccdb15eff9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://dev-app-brisurf.brins.co.id/reporting/download/dG1wL0NvdmVyaW5nRmxhZyZWYWxpZGF0aW9uXzIwMjUwNDIyNzcwNy54bHN4</value>
+      <webElementGuid>be8e6e54-de52-4b19-a16d-6826dbb4b040</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-sm btn-primary</value>
+      <webElementGuid>e47d82f4-aa41-4208-9b59-9b5544066c70</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>target</name>
+      <type>Main</type>
+      <value>_blank</value>
+      <webElementGuid>15080c49-408a-4055-9dbe-7fdbedf503f5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;table&quot;)/tbody[1]/tr[@class=&quot;odd&quot;]/td[9]/a[@class=&quot;btn btn-sm btn-primary&quot;]</value>
+      <webElementGuid>de9594ff-3a9d-42c3-926f-c8f897aeadf7</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//table[@id='table']/tbody/tr[3]/td[9]/a</value>
+      <webElementGuid>7e9a0ca4-2f43-40c9-943a-41b4bf55f7dc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Covering Summary'])[4]/following::a[1]</value>
+      <webElementGuid>661dd78d-86e6-4793-bbdc-72d3687dc8b0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Selesai Diproses'])[1]/following::a[1]</value>
+      <webElementGuid>f1656d13-4a71-458e-952b-9a8dc911d3a6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Rexy Maynaki'])[3]/preceding::a[1]</value>
+      <webElementGuid>033d01d9-1c1a-4539-a510-5d8daef3bd3d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Semua Cabang'])[3]/preceding::a[1]</value>
+      <webElementGuid>ed735fb1-3580-4268-ac23-d026af408128</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, 'https://dev-app-brisurf.brins.co.id/reporting/download/dG1wL0NvdmVyaW5nRmxhZyZWYWxpZGF0aW9uXzIwMjUwNDIyNzcwNy54bHN4')]</value>
+      <webElementGuid>74d28971-b4b5-4b11-b539-6dfed0d85273</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[9]/a</value>
+      <webElementGuid>8f14c9f5-81b0-42ca-a50f-e03c376e9134</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://dev-app-brisurf.brins.co.id/reporting/download/dG1wL0NvdmVyaW5nRmxhZyZWYWxpZGF0aW9uXzIwMjUwNDIyNzcwNy54bHN4']</value>
+      <webElementGuid>88eb15d3-65fd-4b6f-bdc9-8d3976d09a1d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>dropdownCabangBrins</name>
+   <tag></tag>
+   <elementGuidId>bc86dd96-61a2-47f2-bb5b-ea689a553fd2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//span[@id='select2-CBrins-container']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#select2-CBrins-container</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:attr=[title=&quot;
+                                                                                100 | KANTOR PUSAT
+                                                                            &quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>dfe69723-345f-45fe-852c-c3742d07d091</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>select2-selection__rendered</value>
+      <webElementGuid>d7e2c276-6a8c-44ac-9d5b-c542856f40cc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>select2-CBrins-container</value>
+      <webElementGuid>807e0bf1-2e75-47d1-9003-2d97f530c5fd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>
+                                                                                100 | KANTOR PUSAT
+                                                                            </value>
+      <webElementGuid>bb24d126-a3a0-4856-9fc2-4b86b755c709</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                                                                                100 | KANTOR PUSAT
+                                                                            </value>
+      <webElementGuid>8c31750d-6539-4a5c-be67-749fd900e429</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;select2-CBrins-container&quot;)</value>
+      <webElementGuid>f2373956-d914-4eb1-bc40-62bec164af72</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//span[@id='select2-CBrins-container']</value>
+      <webElementGuid>a32e76e3-3b9f-4474-b97a-b3c511148b39</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='home']/div/div/div/div/div/div/div[3]/form/div[4]/div/span/span/span/span</value>
+      <webElementGuid>f6c60dcc-79f3-4a44-8fbc-8863fbbce70d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Cabang Brins'])[1]/following::span[4]</value>
+      <webElementGuid>618ffb3c-63ee-472c-91ee-cc63f846c7cb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Currency'])[1]/following::span[4]</value>
+      <webElementGuid>06cf7a0c-75a6-48d1-ae16-71bf3aff1d13</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tipe Report'])[1]/preceding::span[3]</value>
+      <webElementGuid>dcbc12d1-c386-4dde-80a5-e553367ac211</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Filter Awal Bulan &amp; Tahun'])[1]/preceding::span[3]</value>
+      <webElementGuid>b2c9bee6-1fc2-4457-a4ae-53c73957ebb8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//span/span/span/span</value>
+      <webElementGuid>89648619-fc23-431e-84eb-45d958044186</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[@id = 'select2-CBrins-container' and @title = '
+                                                                                100 | KANTOR PUSAT
+                                                                            ' and (text() = '
+                                                                                100 | KANTOR PUSAT
+                                                                            ' or . = '
+                                                                                100 | KANTOR PUSAT
+                                                                            ')]</value>
+      <webElementGuid>7711b359-fb56-424f-9814-9bb20bf5a248</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

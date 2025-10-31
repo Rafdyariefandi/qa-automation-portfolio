@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>BASC-17-01-010 Klik button unduh saat status sudah Selesai Diproses</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6fee4c39-235a-42bf-8a8e-6166132283d5</testCaseGuid>
+</TestCaseEntity>

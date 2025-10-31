@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Button to Asmik Page</name>
+   <tag></tag>
+   <elementGuidId>7531c072-fa77-4b62-ace1-4a553fe33c4c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='swiper-wrapper-27a13d68165b4c1c']/div[4]/div/a/img</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@src = 'https://dev-app-brisurf.brins.co.id/public/LandingPage/img/v2/ASMIK.png']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.swiper-slide.swiper-slide-visible.swiper-slide-fully-visible.swiper-slide-active > div.card-icon.d-flex.align-items-center.justify-content-center > a > img.d-block.image</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;2 / 9&quot;i >> internal:role=link</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>84d7f5fa-8ca9-4356-bfa0-8038659f3393</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>https://dev-app-brisurf.brins.co.id/public/LandingPage/img/v2/ASMIK.png</value>
+      <webElementGuid>a0679699-42b5-4f72-99b9-90aafa43e652</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>d-block image</value>
+      <webElementGuid>0b95ae31-3159-4e27-8174-5fd27b357a49</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;swiper-wrapper-27a13d68165b4c1c&quot;)/div[@class=&quot;swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active&quot;]/div[@class=&quot;card-icon d-flex align-items-center justify-content-center&quot;]/a[1]/img[@class=&quot;d-block image&quot;]</value>
+      <webElementGuid>30b0a423-bd5a-4734-b140-52084eb538b7</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='swiper-wrapper-27a13d68165b4c1c']/div[4]/div/a/img</value>
+      <webElementGuid>90c3def2-8386-415c-8337-11668c8756b7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:img</name>
+      <type>Main</type>
+      <value>//img[contains(@src,'https://dev-app-brisurf.brins.co.id/public/LandingPage/img/v2/ASMIK.png')]</value>
+      <webElementGuid>ded22853-6c52-46ae-ab36-18aebf366dc3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div/a/img</value>
+      <webElementGuid>2f6d999e-c390-4abc-ad78-492dc7be613a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = 'https://dev-app-brisurf.brins.co.id/public/LandingPage/img/v2/ASMIK.png']</value>
+      <webElementGuid>6e9baa72-93bd-4cbe-aa45-13c90ec226dc</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
